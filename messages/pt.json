@@ -172,7 +172,7 @@
       "doseAboveSyringeCapacity": "O resultado ultrapassa 100 unidades (1 mL em uma seringa U-100), excedendo a capacidade de uma seringa de 1 mL. Confirme a concentração e o preparo adequado com um profissional de saúde habilitado.",
       "concentrationVeryHigh": "Concentração de peptídeo muito alta. Confira se o frasco dissolveu por completo e se a quantidade de água bacteriostática está correta.",
       "iuNotConvertible": "UI (unidades internacionais) não podem ser convertidas de forma confiável em massa sem dados de bioatividade específicos da substância. Consulte o fabricante do peptídeo ou um profissional de saúde para saber a conversão correta de UI para massa no composto específico.",
-      "exceedsBarrel": "Esta dose precisa de {ml} mL, mais do que a {syringe} comporta ({max} mL). Use uma seringa maior, ou reconstitua com mais água para uma concentração menor."
+      "exceedsBarrel": "Esta dose precisa de {ml} mL, mais do que a {syringe} comporta ({max} mL). Use uma seringa maior, ou reconstitua com menos água para uma concentração maior."
     }
   },
   "learn": {

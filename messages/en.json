@@ -168,11 +168,11 @@
       "genericError": "Something looks off with those numbers."
     },
     "warning": {
-      "doseBelowOneUnit": "Dose is less than 1 syringe unit, so measurement accuracy is poor at this scale. Consider reconstituting with less bacteriostatic water for a higher concentration.",
-      "doseAboveSyringeCapacity": "Dose exceeds 100 units (1 mL on a U-100 syringe), more than a single 1 mL syringe holds. Reconstitute with more bacteriostatic water for a lower concentration.",
+      "doseBelowOneUnit": "Dose is less than 1 syringe unit, so measurement accuracy is poor at this scale. Consider reconstituting with more bacteriostatic water for a lower concentration.",
+      "doseAboveSyringeCapacity": "Dose exceeds 100 units (1 mL on a U-100 syringe), more than a single 1 mL syringe holds. Reconstitute with less bacteriostatic water for a higher concentration.",
       "concentrationVeryHigh": "Very high peptide concentration. Double-check the vial fully dissolved and that the bacteriostatic water amount is correct.",
       "iuNotConvertible": "IU (International Units) cannot be reliably converted to mass without substance-specific bioactivity data. Consult the peptide manufacturer or a healthcare professional for the correct IU-to-mass conversion for the specific compound.",
-      "exceedsBarrel": "This dose needs {ml} mL, more than the {syringe} holds ({max} mL). Use a larger syringe, or mix with more water for a weaker concentration."
+      "exceedsBarrel": "This dose needs {ml} mL, more than the {syringe} holds ({max} mL). Use a larger syringe, or mix with less water for a stronger concentration."
     }
   },
   "learn": {

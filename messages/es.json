@@ -172,7 +172,7 @@
       "doseAboveSyringeCapacity": "El resultado supera las 100 unidades (1 mL en una jeringa U-100), excediendo la capacidad de una jeringa de 1 mL. Confirma la concentración y la preparación adecuada con un profesional de salud calificado.",
       "concentrationVeryHigh": "Concentración de péptido muy alta. Verifica que el polvo se haya disuelto por completo y que la cantidad de agua bacteriostática sea correcta.",
       "iuNotConvertible": "Las UI (unidades internacionales) no pueden convertirse de forma confiable a masa sin datos de bioactividad específicos de la sustancia. Consulta al fabricante del péptido o a un profesional de la salud para conocer la conversión correcta de UI a masa en el compuesto específico.",
-      "exceedsBarrel": "Esta dosis necesita {ml} mL, más de lo que contiene la {syringe} ({max} mL). Usa una jeringa más grande, o mezcla con más agua para una concentración menor."
+      "exceedsBarrel": "Esta dosis necesita {ml} mL, más de lo que contiene la {syringe} ({max} mL). Usa una jeringa más grande, o mezcla con menos agua para una concentración mayor."
     }
   },
   "learn": {
